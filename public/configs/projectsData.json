@@ -1,6 +1,72 @@
 [
     {
+        "pos": { "x": 0, "y": 350 },
+        "thumbnail": "localisation-project",
+        "data": {
+            "title": "Localisation using IMU/GPS + Visual SLAM for a FSAE Vehicle",
+            "links": [
+                {
+                    "id": 0,
+                    "name": "[REDACTED - EMAIL FOR SOURCE CODE]",
+                    "link": ""
+                }
+            ]
+        }
+    },
+    {
         "pos": { "x": 0, "y": 840 },
+        "thumbnail": "trf-game-project",
+        "data": {
+            "title": "The Right Fix (Game)",
+            "links": [
+                {
+                    "id": 0,
+                    "name": "itch.io Page",
+                    "link": "https://ptwo22.itch.io/the-right-fix"
+                }
+            ]
+        }
+    },
+    {
+        "pos": { "x": 0, "y": 1330 },
+        "thumbnail": "sttc-game-project",
+        "data": {
+            "title": "Stick to the Script [GAME IN DEVELOPMENT]",
+            "links": [
+
+            ]
+        }
+    },
+    {
+        "pos": { "x": 0, "y": 1820 },
+        "thumbnail": "waste-project",
+        "data": {
+            "title": "Waste-to-Energy Simulation: Biogas Production from Food Waste",
+            "links": [
+                {
+                    "id": 0,
+                    "name": "Source Code",
+                    "link": "https://github.com/PTwo22/ADM1-simulation"
+                }
+            ]
+        }
+    },
+    {
+        "pos": { "x": 0, "y": 2310 },
+        "thumbnail": "facial-recognition-project",
+        "data": {
+            "title": "Facial Recognition System with Emotion and Liveness",
+            "links": [
+                {
+                    "id": 0,
+                    "name": "Source Code",
+                    "link": "https://github.com/DionFinn/AMLFacialRecognitionProject"
+                }
+            ]
+        }
+    },
+    {
+        "pos": { "x": 0, "y": 2800 },
         "thumbnail": "portfolio-site-project",
         "data": {
             "title": "A 'Fun and Interactive' Portfolio Website",
@@ -19,7 +85,7 @@
         }
     },
     {
-        "pos": { "x": 0, "y": 1330 },
+        "pos": { "x": 0, "y": 3290 },
         "thumbnail": "hazard-detection-project",
         "data": {
             "title": "IoT Hazard Detection and Alert System (Collaborative Project)",
@@ -31,14 +97,14 @@
                 },
                 {
                     "id": 1,
-                    "name": "Source Code [REDACTED]",
+                    "name": "[REDACTED - EMAIL FOR SOURCE CODE]",
                     "link": ""
                 }
             ]
         }
     },
     {
-        "pos": { "x": 0, "y": 1820 },
+        "pos": { "x": 0, "y": 3780 },
         "thumbnail": "smart-traffic-project",
         "data": {
             "title": "IoT Smart Traffic System",
@@ -57,7 +123,7 @@
         }
     },
     {
-        "pos": { "x": 0, "y": 2310 },
+        "pos": { "x": 0, "y": 4270 },
         "thumbnail": "2d-rpg-game-project",
         "data": {
             "title": "2D RPG Game (Demo)",
@@ -72,16 +138,6 @@
                     "name": "Source Code",
                     "link": "https://github.com/PTwo22/2D_Game"
                 }
-            ]
-        }
-    },
-    {
-        "pos": { "x": 0, "y": 350 },
-        "thumbnail": "sttc-game-project",
-        "data": {
-            "title": "Stick to the Script [GAME IN DEVELOPMENT]",
-            "links": [
-
             ]
         }
     }
