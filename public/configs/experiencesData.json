@@ -4,16 +4,29 @@
         "cardHeight": 250,
         "roleData": {
             "title": "Vehicle Control Team Member",
-            "description": "A developer of Team Swinburne FSAE autonomous car. Currently developing and integrating the car's pathfinding algorithm using computer vision, Python CV2, and is simulated/tested using the Robot Operating System (ROS).",
+            "description": "A developer of Swinburne's FSAE autonomous car. Pioneered the team's localisation and mapping algorithm (SLAM) within the ROS 2 framework and early path planning algorithms.",
             "company": {
                 "name": "Swinburne Formula SAE",
                 "startDate": "September 2025",
-                "endDate": "Present"
+                "endDate": "December 2026"
             }
         }
     },
-        {
+    {
         "pos": { "x": 150, "y": 180 },
+        "cardHeight": 250,
+        "roleData": {
+            "title": "Research Assstant / Developer Intern",
+            "description": "Developer of a simulation for converting food waste into biogas using Python. Led a sub-team within the project and delivered a technical report and presentations filled with research-backed evidence, simulation outputs and visualisations.",
+            "company": {
+                "name": "Shaping STEM Futures",
+                "startDate": "August 2026",
+                "endDate": "November 2026"
+            }
+        }
+    },
+    {
+        "pos": { "x": 150, "y": 460 },
         "cardHeight": 250,
         "roleData": {
             "title": "Creative Director",
@@ -26,7 +39,7 @@
         }
     },
     {
-        "pos": { "x": 150, "y": 460 },
+        "pos": { "x": 150, "y": 740 },
         "cardHeight": 250,
         "roleData": {
             "title": "Creative Officer",
@@ -39,7 +52,7 @@
         }
     },
     {
-        "pos": { "x": 150, "y": 740 },
+        "pos": { "x": 150, "y": 1020 },
         "cardHeight": 250,
         "roleData": {
             "title": "Volunteer & Peer Mentor",
