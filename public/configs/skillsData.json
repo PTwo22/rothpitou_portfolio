@@ -1,6 +1,6 @@
 [
     {
-        "pos": { "x": 0, "y": 0 },
+        "pos": { "x": -200, "y": -200 },
         "name": "JavaScript",
         "logoData": {
             "name": "javascript-logo",
@@ -27,7 +27,7 @@
         }
     },
     {
-        "pos": { "x": -200, "y": -200 },
+        "pos": { "x": -600, "y": -200 },
         "name": "HTML",
         "logoData": {
             "name": "html-logo",
@@ -45,7 +45,16 @@
         }
     },
     {
-        "pos": { "x": -400, "y": 0 },
+        "pos": { "x": -600, "y": 0 },
+        "name": "Godot",
+        "logoData": {
+            "name": "godot-logo",
+            "width": 128,
+            "height": 128
+        }
+    },
+    {
+        "pos": { "x": -200, "y": 200 },
         "name": "Flask",
         "logoData": {
             "name": "flask-logo",
@@ -54,7 +63,7 @@
         }
     },
     {
-        "pos": { "x": -400, "y": 200 },
+        "pos": { "x": 0, "y": 200 },
         "name": "Arduino",
         "logoData": {
             "name": "arduino-logo",
@@ -63,7 +72,25 @@
         }
     },
     {
-        "pos": { "x": -200, "y": 200 },
+        "pos": { "x": -600, "y": 200 },
+        "name": "ROS 2",
+        "logoData": {
+            "name": "ros2-logo",
+            "width": 128,
+            "height": 128
+        }
+    },
+    {
+        "pos": { "x": -400, "y": 200 },
+        "name": "RViz",
+        "logoData": {
+            "name": "rviz-logo",
+            "width": 128,
+            "height": 128
+        }
+    },
+    {
+        "pos": { "x": -400, "y": 0 },
         "name": "Java",
         "logoData": {
             "name": "java-logo",
@@ -72,10 +99,19 @@
         }
     },
     {
-        "pos": { "x": 0, "y": 200 },
+        "pos": { "x": 0, "y": 0 },
         "name": "C++",
         "logoData": {
             "name": "cpp-logo",
+            "width": 128,
+            "height": 128
+        }
+    },
+    {
+        "pos": { "x": -600, "y": 400 },
+        "name": "Ultralytics\n  (YOLO)",
+        "logoData": {
+            "name": "ultralytics-logo",
             "width": 128,
             "height": 128
         }
@@ -103,6 +139,15 @@
         "name": "OpenCV",
         "logoData": {
             "name": "opencv-logo",
+            "width": 128,
+            "height": 128
+        }
+    },
+    {
+        "pos": { "x": -600, "y": -400 },
+        "name": " Linux\n(Ubuntu)",
+        "logoData": {
+            "name": "ubuntu-logo",
             "width": 128,
             "height": 128
         }

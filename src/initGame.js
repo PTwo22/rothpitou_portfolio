@@ -80,10 +80,15 @@ export async function initGame(){ // async because we'll load json files
     k.loadSprite("java-logo", "./logos/java-logo.png");
     k.loadSprite("cpp-logo", "./logos/cpp-logo.png");
     k.loadSprite("flask-logo", "./logos/flask-logo.png");
+    k.loadSprite("ros2-logo", "./logos/ros2-logo.png");
+    k.loadSprite("rviz-logo", "./logos/rviz-logo.png");
 
     k.loadSprite("scikit-learn-logo", "./logos/scikit-learn-logo.png");
     k.loadSprite("opencv-logo", "./logos/opencv-logo.png");
     k.loadSprite("git-logo", "./logos/git-logo.png");
+    k.loadSprite("ubuntu-logo", "./logos/ubuntu-logo.png");
+    k.loadSprite("ultralytics-logo", "./logos/ultralytics-logo.png");
+    k.loadSprite("godot-logo", "./logos/godot-logo.png");
 
     k.loadSprite("mysql-logo", "./logos/mysql-logo.png");
     k.loadSprite("aws-logo", "./logos/aws-logo.png");
