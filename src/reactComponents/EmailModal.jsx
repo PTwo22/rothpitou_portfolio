@@ -59,13 +59,13 @@ export default function EmailModal(){
                             <h1>Contact Me</h1>
 
                             <label>Name</label>
-                            <input type="text" name="user_name" required placeholder="e.g. Kimi No Nawa"/>
+                            <input type="text" name="user_name" required placeholder="Mr. John Apple"/>
 
                             <label>Email</label>
-                            <input type="email" name="user_email" required placeholder="Your Email"/>
+                            <input type="email" name="user_email" required placeholder="johnapple@gmail.com"/>
 
                             <label>Subject</label>
-                            <input type="subject" name="subject" required placeholder="Your Subject"/>
+                            <input type="subject" name="subject" required placeholder="I want to hire you."/>
 
                             <label>Message</label>
                             <textarea name="message" rows="4" required placeholder="Your Message (e.g. awesome website and I want to work with you)"></textarea>
